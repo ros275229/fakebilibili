@@ -1,4 +1,4 @@
-# 仿B站微服务项目
+# fakebilibili
 
 实现了以下功能：
 - 视频的上传、查看、点赞、评论、收藏、弹幕
@@ -79,12 +79,4 @@
 
 ### 智能生成
 - **讯飞星火** 的文生文调用
-- **讯飞星火** 的文生图、给主题生成PPT所有文案（全网首发）
-
----
-
-## 项目地址
-
-项目地址：[https://labilibili.com](https://labilibili.com)，演示地址：[https://labilibili.com/video/演示.mp4](https://labilibili.com/video/演示.mp4)，欢迎访问项目，给GitHub点个小星星就更好了
-
----
+- **讯飞星火** 的文生图、给主题生成PPT所有文案
