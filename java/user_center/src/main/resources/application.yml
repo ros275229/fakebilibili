@@ -16,8 +16,8 @@ spring:
     type: com.alibaba.druid.pool.DruidDataSource
     name: datasource
     url: jdbc:mysql://localhost:3306/bilibili?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true
-    username: root
-    password: 1234
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:1234}
   application:
     name: user-center
   cloud:
@@ -28,8 +28,8 @@ spring:
 module-name: user_center
 minio:
   url: http://localhost:9000
-  access.name: minioadmin
-  access.secret: minioadmin
+  access.name: ${MINIO_ACCESS_NAME:minioadmin}
+  access.secret: ${MINIO_ACCESS_SECRET:minioadmin}
   bucket.name: user-cover
 global-exception-handler:
   enabled: true
